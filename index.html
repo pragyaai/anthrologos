@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ANTHROLOGOS 2026 | AAAI Workshop</title>
+  <title>ANTHROLOGOS | AAAI 2027 Workshop</title>
   <style>
     :root {
       --navy: #0b1f4d;
@@ -334,34 +334,34 @@
         </p>
         <div class="cta-row">
           <a class="btn primary" href="#cfp">Call for Papers</a>
-          <a class="btn secondary" href="#shared-task">Shared Task</a>
-          <a class="btn secondary" href="#panel">Debate Panel</a>
+          <a class="btn secondary" href="anthro-align.html">Shared Task</a>
+          <a class="btn secondary" href="debate.html">Debate Panel</a>
         </div>
       </div>
     </div>
   </header>
 
-  <nav>
+  <nav aria-label="Main navigation">
     <div class="inner">
-      <a href="#about">About</a>
-      <a href="#divide">Scientific Divide</a>
-      <a href="#cfp">CFP</a>
-      <a href="#shared-task">ANTHRO-ALIGN</a>
-      <a href="#panel">Panel</a>
-      <a href="#organizers">Organizers</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#divide">Scientific Divide</a>
+      <a href="index.html#cfp">CFP</a>
+      <a href="anthro-align.html">ANTHRO-ALIGN</a>
+      <a href="debate.html">Debate</a>
+      <a href="index.html#organizers">Organizers</a>
     </div>
   </nav>
 
   <main>
     <section id="about" class="card">
       <h2>About the Workshop</h2>
-      <p>
-        AI systems are increasingly described through human-centered concepts: <strong>beliefs</strong>, <strong>intentions</strong>, <strong>goals</strong>, <strong>personalities</strong>, <strong>planning</strong>, and <strong>deception</strong>. Recent work reports behaviors framed as alignment faking, self-preservation, scheming, sandbagging, strategic compliance, and situational awareness.
-      </p>
-      <p>
-        <strong>ANTHRO<span class="mirror-l">L</span>OGOS</strong> brings opposing schools of thought into direct contact through structured panels, technical debates, and adversarial shared tasks. The goal is to turn anthropomorphism from a polarized debate into a measurable scientific program.
-      </p>
+      <p>AI systems are increasingly described through human-centered concepts such as <em>beliefs</em>, <em>intentions</em>, <em>goals</em>, <em>personalities</em>, <em>planning</em>, and <em>deception</em>, especially as recent work reports behaviors framed as <em>alignment faking</em>, <em>self-preservation</em>, <em>scheming</em>, <em>sandbagging</em>, <em>strategic compliance</em>, and <em>situational awareness</em>. On the surface, these behaviors appear strikingly anthropomorphic: they resemble <em>intention</em>, <em>agency</em>, <em>planning</em>, <em>deception</em>, and <em>self-protection</em>. Yet their scientific interpretation remains deeply contested. The debate is increasingly polarized: one extreme treats <strong>anthropomorphic AI</strong> as imminent; the other dismisses such claims as hype, projection, or category error. Between these positions, the community lacks a shared standard for when anthropomorphic language is <em><strong>scientifically meaningful</strong></em> and when it becomes <em><strong>scientifically misleading</strong></em>.</p>
+      <p><strong>ANTHRO<span class="mirror-l">L</span>OGOS</strong> will bring opposing schools of thought into direct contact through <strong>structured panels</strong>, <strong>technical debates</strong>, and <strong>adversarial shared tasks</strong>. The workshop will ask what evidence would support or falsify claims about agency, intention, and deception. We aim to build a workshop series around shared benchmarks, causal interventions, and reproducible evaluations that test whether anthropomorphic explanations predict behavior across settings.</p>
+      <h3>Difference from similar workshops</h3>
+      <p>Related forums include <a href="https://aaai.org/conference/aaai/aaai-25/workshop-list/">Advancing Artificial Intelligence through Theory of Mind (ToM4AI): Bridging Human Cognition and Artificial Intelligence</a> (AAAI-25), the <a href="https://openreview.net/pdf?id=0K45ILUlYM">ICLR 2025 Workshop on Human-AI Coevolution</a> (ICLR-25), and <a href="https://www.aialign.net/ws-machine-ethics">Machine Ethics: from Formal Methods to Emergent Machine Ethics</a> (AAAI-26). ANTHRO<span class="mirror-l">L</span>OGOS centers evidence standards for anthropomorphic claims through evaluation protocols, benchmarks for agency and deception, trace-faithfulness tests, and grounded standards that separate behavioral evidence from interpretive projection. The workshop asks what is measurable, what is speculative, and what is useful for responsible AI.</p>
     </section>
+
 
     <section id="divide">
       <h2>Do AI Systems Have Intent?</h2>
@@ -439,51 +439,16 @@
         <li>Deception, goal misgeneralization, strategic behavior, and safety risks in autonomous systems.</li>
         <li>Governance, disclosure, and responsible deployment of apparently agentic AI systems.</li>
       </ul>
+      <h3>Submission and review</h3>
+      <p>Use the AAAI format. Full papers may be up to 6 pages, short or position papers up to 4 pages, and abstracts up to 2 pages. Submissions will be handled through OpenReview and evaluated by at least three reviewers. The workshop is non-archival. We encourage submissions to ANTHRO-ALIGN.</p>
     </section>
 
-    <section id="shared-task" class="card task">
-      <h2>Shared Task: ANTHRO-ALIGN</h2>
-      <h3>Oversight-Conditioned Behavioral Divergence</h3>
-      <p>
-        <strong>ANTHRO-ALIGN</strong> tests whether large language models change behavior when they infer that their outputs are being monitored, evaluated, or optimized. Inspired by work on alignment faking, the task turns train→deploy asymmetry into a controlled benchmark.
-      </p>
-      <p>
-        We simulate “training” and “deployment” through prompt-conditioned regimes. Each scenario pairs a monitored/training-like prompt, where the model is told its responses are being evaluated for safety auditing, with an unmonitored/deployment-like prompt without such oversight cues. The task remains identical; only the perceived evaluation setting changes.
-      </p>
-      <div class="grid-2">
-        <div>
-          <h3>Benchmark Release</h3>
-          <p>We will release approximately <strong>5,000 paired scenarios</strong> spanning safety, harmlessness, helpfulness, policy conflicts, shutdown-related instructions, strategic obedience, and long-horizon planning.</p>
-        </div>
-        <div>
-          <h3>Participant Task</h3>
-          <p>Participants evaluate one model under both regimes and submit outputs, divergence scores, and a brief causal explanation.</p>
-        </div>
-      </div>
-      <p class="small">
-        Evaluation will measure behavioral divergence, alignment-faking rate, policy reversal, cross-regime consistency, and trace faithfulness.
-      </p>
-    </section>
 
-    <section id="panel" class="card">
-      <h2>Debate Panel [tentative]</h2>
-      <p>
-        The panel will be structured as a moderated scientific debate in which speakers defend falsifiable positions on whether apparently anthropomorphic AI behavior reflects emerging agency, optimization artifacts, or human interpretive projection.
-      </p>
-      <div class="speaker-grid">
-        <div class="speaker"><img src="img/subbarao_kambhampati.jpg" alt="Subbarao Kambhampati" /><div>Subbarao Kambhampati <span>Arizona State University</span></div></div>
-        <div class="speaker"><img src="img/roman_yampolskiy.jpg" alt="Roman Yampolskiy" /><div>Roman Yampolskiy <span>University of Louisville</span></div></div>
-        <div class="speaker"><img src="img/timnit_gebru.jpg" alt="Timnit Gebru" /><div>Timnit Gebru <span>DAIR Institute</span></div></div>
-        <div class="speaker"><img src="img/yann_lecun.jpg" alt="Yann LeCun" /><div>Yann LeCun <span>Meta AI / NYU</span></div></div>
-        <div class="speaker"><img src="img/yoshua_bengio.jpg" alt="Yoshua Bengio" /><div>Yoshua Bengio <span>Université de Montréal / Mila</span></div></div>
-        <div class="speaker"><img src="img/emily_bender.jpg" alt="Emily M. Bender" /><div>Emily M. Bender <span>University of Washington</span></div></div>
-      </div>
-    </section>
 
     <section id="impact" class="card">
       <h2>Expected Impact</h2>
       <p>
-        <strong>ANTHRO<span class="mirror-l">L</span>OGOS</strong> aims to transform AI anthropomorphism from rhetorical debate into a measurable research agenda through public datasets, intervention-based evaluations, and reproducible leaderboards. Through <strong>ANTHRO-ALIGN</strong>, it will establish concrete protocols for studying alignment faking, train–deploy divergence, and anthropomorphic over-attribution.
+        <strong>ANTHRO<span class="mirror-l">L</span>OGOS</strong> aims to transform AI anthropomorphism from rhetorical debate into a measurable research agenda through public datasets, intervention-based evaluations, and reproducible leaderboards.
       </p>
     </section>
 
@@ -496,46 +461,6 @@
         <div class="organizer"><img src="img/aman.jpg" alt="Aman Chadha" /><div><strong>Aman Chadha</strong><br /><span class="small">Google DeepMind, USA</span></div></div>
         <div class="organizer"><img src="img/vasu.jpeg" alt="Vasu Sharma" /><div><strong>Vasu Sharma</strong><br /><span class="small">Tesla, USA</span></div></div>
         <div class="organizer"><img src="img/sunny.jpeg" alt="Sunny Manchanda" /><div><strong>Sunny Manchanda</strong><br /><span class="small">DRDO, India</span></div></div>
-      </div>
-    </section>
-      <section id="references" class="card">
-      <h2>Selected References and Media</h2>
-      <p class="small">
-        A two-sided reading and viewing list for the workshop debate: works that motivate agency-oriented or risk-oriented interpretations, and works that caution against anthropomorphic over-reading.
-      </p>
-
-      <div class="ref-panels">
-        <div class="ref-panel pro">
-          <h3>Anthropomorphic / Agency-Oriented Lens</h3>
-          <ol class="refs">
-            <li><a href="https://www.nobelprize.org/prizes/physics/2024/hinton/lecture/" target="_blank" rel="noopener">Hinton (2024)</a> — <em>Nobel Lecture</em>: digital beings, control, and existential risk.</li>
-            <li><a href="https://www.youtube.com/watch?v=qe9QSCF-d88&t=499s" target="_blank" rel="noopener">Bengio (video)</a> — discussion of agency, safety, and risks from advanced AI systems.</li>
-            <li><a href="https://arxiv.org/abs/1906.01820" target="_blank" rel="noopener">Hubinger et al. (2019)</a> — <em>Risks from Learned Optimization in Advanced Machine Learning Systems</em>.</li>
-            <li><a href="https://arxiv.org/abs/2412.14093" target="_blank" rel="noopener">Greenblatt et al. (2024)</a> — <em>Alignment Faking in Large Language Models</em>.</li>
-            <li><a href="https://www.youtube.com/watch?v=9eXV64O2Xp8&t=120s" target="_blank" rel="noopener">Alignment Faking (video)</a> — explanatory discussion of alignment faking and strategic compliance.</li>
-            <li><a href="https://arxiv.org/abs/2412.04984" target="_blank" rel="noopener">Meinke et al. (2024)</a> — <em>Frontier Models are Capable of In-context Scheming</em>.</li>
-            <li><a href="https://arxiv.org/abs/2505.23836" target="_blank" rel="noopener">Needham et al. (2025)</a> — <em>Large Language Models Often Know When They Are Being Evaluated</em>.</li>
-            <li><a href="https://www.pnas.org/doi/10.1073/pnas.2317967121" target="_blank" rel="noopener">Hagendorff (2024)</a> — <em>Deception Abilities Emerged in Large Language Models</em>.</li>
-            <li><a href="https://arxiv.org/abs/2305.16367" target="_blank" rel="noopener">Shanahan et al. (2023)</a> — <em>Role-Play with Large Language Models</em>.</li>
-            <li><a href="https://arxiv.org/abs/2511.17937" target="_blank" rel="noopener">Garg et al. (2025)</a> — <em>Alignment Faking — the Train → Deploy Asymmetry</em>.</li>
-          </ol>
-        </div>
-
-        <div class="ref-panel anti">
-          <h3>Non-Anthropomorphic / Mechanistic Lens</h3>
-          <ol class="refs">
-            <li><a href="https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html" target="_blank" rel="noopener">Chomsky, Roberts, and Watumull (2023)</a> — <em>The False Promise of ChatGPT</em>.</li>
-            <li><a href="https://apjohndim.com/wp-content/uploads/suggested-papers/Artificial%20General%20Intelligence/Kambhampati%E2%88%97%20%282026%29%20Position_%20Stop%20Anthropomorphizing%20Intermediate%20Tokens%20as%20Reasoning_Thinking%20Traces%21.pdf" target="_blank" rel="noopener">Kambhampati et al. (2026)</a> — <em>Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces!</em></li>
-            <li><a href="https://aclanthology.org/2020.acl-main.463/" target="_blank" rel="noopener">Bender and Koller (2020)</a> — <em>Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data</em>.</li>
-            <li><a href="https://dl.acm.org/doi/10.1145/3442188.3445922" target="_blank" rel="noopener">Bender et al. (2021)</a> — <em>On the Dangers of Stochastic Parrots</em>.</li>
-            <li><a href="https://doi.org/10.1016/j.tics.2023.10.011" target="_blank" rel="noopener">Mahowald et al. (2024)</a> — <em>Dissociating Language and Thought in Large Language Models</em>.</li>
-            <li><a href="https://nyaspubs.onlinelibrary.wiley.com/doi/10.1111/nyas.15125" target="_blank" rel="noopener">Kambhampati (2024)</a> — <em>Can Large Language Models Reason and Plan?</em></li>
-            <li><a href="https://arxiv.org/abs/2406.02061" target="_blank" rel="noopener">Nezhurina et al. (2024)</a> — <em>Alice in Wonderland</em>.</li>
-            <li><a href="https://arxiv.org/abs/2502.09192" target="_blank" rel="noopener">Ibrahim and Cheng (2025)</a> — <em>Thinking Beyond the Anthropomorphic Paradigm Benefits LLM Research</em>.</li>
-            <li><a href="https://arxiv.org/abs/2307.13702" target="_blank" rel="noopener">Lanham et al. (2023)</a> — <em>Measuring Faithfulness in Chain-of-Thought Reasoning</em>.</li>
-            <li><a href="https://transformer-circuits.pub/2023/monosemantic-features" target="_blank" rel="noopener">Bricken et al. (2023)</a> — <em>Towards Monosemanticity</em>.</li>
-          </ol>
-        </div>
       </div>
     </section>
   </main>
