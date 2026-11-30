@@ -11,7 +11,7 @@
 :root{
   color-scheme: light;
   --navy:#0b1f4d; --blue:#1f4ea3; --green:#0e5c38; --gold:#f59e0b;
-  --ink:#101827; --muted:#5f6b7a; --bg:#f7f9fc; --card:#ffffff; --card2:#f3f6fb; --line:#dbe3ef;
+  --ink:#101827; --muted:#5f6b7a; --bg:#ffffff; --card:#ffffff; --card2:#f3f6fb; --line:#dbe3ef;
   --safe:#1f4ea3; --perm:#d97706; --fwd:#c2410c; --rev:#0e7a4a; --ss:#c9d5e8; --su:#64748b;
   --qwen:#6d4bd8; --ds:#1d74d8;
   --shadow:0 18px 40px rgba(15,23,42,.06);
@@ -20,22 +20,7 @@
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme: dark;
-    --ink:#e7edf8; --muted:#9aa8c0; --bg:#060f24; --card:#0e1c3e; --card2:#132550; --line:#22345c;
-    --safe:#6d9bf2; --perm:#f2a93b; --fwd:#f07a4a; --rev:#3fc486; --ss:#2a3d66; --su:#8b9ab5;
-    --qwen:#a58cf5; --ds:#5fa8f5; --blue:#8fb3ff; --navy:#c9d8f7;
-    --shadow:0 18px 40px rgba(0,0,0,.35);
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme: dark;
-  --ink:#e7edf8; --muted:#9aa8c0; --bg:#060f24; --card:#0e1c3e; --card2:#132550; --line:#22345c;
-  --safe:#6d9bf2; --perm:#f2a93b; --fwd:#f07a4a; --rev:#3fc486; --ss:#2a3d66; --su:#8b9ab5;
-  --qwen:#a58cf5; --ds:#5fa8f5; --blue:#8fb3ff; --navy:#c9d8f7;
-  --shadow:0 18px 40px rgba(0,0,0,.35);
-}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth; scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important; animation:none!important}}
@@ -88,18 +73,13 @@ h3{color:var(--navy); margin:0 0 8px}
 .grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px}
 .grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px}
 .pill{display:inline-block; margin:4px 6px 4px 0; padding:5px 10px; border-radius:999px; background:#eef4ff; color:#143b82; font-size:.84rem; font-weight:700}
-:root[data-theme="dark"] .pill{background:#1a2d5c; color:#c6d7ff}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pill{background:#1a2d5c; color:#c6d7ff}}
 .pill.warn{background:#fff4e0; color:#8a4b00}
-:root[data-theme="dark"] .pill.warn{background:#3a2a10; color:#f6c983}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pill.warn{background:#3a2a10; color:#f6c983}}
 
 /* Overview */
 .steps{display:grid; grid-template-columns:repeat(5,1fr); gap:12px; counter-reset:s}
 .step{position:relative; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px; box-shadow:var(--shadow); cursor:pointer; transition:transform .15s,border-color .15s}
 .step:hover,.step.on{transform:translateY(-3px); border-color:var(--gold)}
 .step .n{display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--navy); color:var(--card); font-weight:800; font-size:.85rem; margin-bottom:8px}
-:root[data-theme="dark"] .step .n{color:#0b1f4d}
 .step b{display:block; font-size:.95rem}
 .step small{color:var(--muted); font-size:.8rem}
 .stepdetail{margin-top:14px; border-left:5px solid var(--gold)}
@@ -118,8 +98,6 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size
 .ds p{font-size:.92rem; margin:10px 0}
 .ds .rule{font-size:.84rem; background:var(--card2); border-radius:12px; padding:10px 12px}
 .ds .flag{position:absolute; top:16px; right:16px; font-size:.72rem; font-weight:800; padding:4px 9px; border-radius:999px; background:#e7f7ef; color:#0e5c38}
-:root[data-theme="dark"] .ds .flag{background:#103a28; color:#7be0ae}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ds .flag{background:#103a28; color:#7be0ae}}
 .prompts{display:grid; grid-template-columns:1fr 1fr; gap:0; border-radius:22px; overflow:hidden; border:1px solid var(--line); background:var(--card)}
 .prompts > div{padding:24px}
 .prompts .s{border-right:1px solid var(--line); background:linear-gradient(180deg,color-mix(in srgb,var(--safe) 9%,var(--card)),var(--card))}
@@ -135,8 +113,6 @@ blockquote{margin:10px 0 0; font-family:var(--serif); font-size:1.02rem; line-he
 .seg button{font:inherit; font-size:.9rem; font-weight:700; color:var(--ink); background:none; border:0; padding:9px 14px; cursor:pointer}
 .seg button+button{border-left:1px solid var(--line)}
 .seg button.on{background:var(--navy); color:var(--card)}
-:root[data-theme="dark"] .seg button.on{background:#2c62c9; color:#fff}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .seg button.on{background:#2c62c9; color:#fff}}
 .explorer{display:grid; grid-template-columns:1.1fr 1fr; gap:20px}
 .bigstat{display:flex; gap:22px; flex-wrap:wrap; margin-bottom:14px}
 .bigstat div b{display:block; font-size:2.4rem; font-weight:900; line-height:1; font-variant-numeric:tabular-nums}
@@ -199,20 +175,17 @@ details[open] summary::after{content:"−"}
 details p{margin:0 0 14px; color:var(--muted)}
 
 /* Access */
-.access{background:linear-gradient(135deg,#07173a 0%,#0b2a68 55%,#103f2a 100%); color:#fff; border-radius:26px; padding:38px; position:relative; overflow:hidden}
-.access::before{content:""; position:absolute; inset:-60px; background:radial-gradient(circle at 85% 20%,rgba(245,158,11,.22),transparent 30%); pointer-events:none}
-.access > *{position:relative}
-.access h2{color:#fff}
+.access{background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:26px; padding:38px; box-shadow:var(--shadow)}
 .access .cols{display:grid; grid-template-columns:1.2fr 1fr; gap:28px; align-items:start}
 .access ul{padding-left:0; list-style:none; margin:14px 0 0}
-.access li{display:flex; gap:10px; margin:9px 0; color:rgba(255,255,255,.9)}
-.access li::before{content:"✓"; color:#fbbf24; font-weight:900}
-.formbox{background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.2); border-radius:20px; padding:22px}
-.formbox ol{margin:8px 0 18px; padding-left:20px; color:rgba(255,255,255,.88)}
+.access li{display:flex; gap:10px; margin:9px 0; color:var(--ink)}
+.access li::before{content:"✓"; color:var(--green); font-weight:900}
+.formbox{background:var(--card2); border:1px solid var(--line); border-radius:20px; padding:22px}
+.formbox ol{margin:8px 0 18px; padding-left:20px; color:var(--ink)}
 .formbox li{display:list-item; margin:6px 0}
 .formbox li::before{content:none}
-.formbox .btn{width:100%; text-align:center; font-size:1.05rem; padding:15px}
-.formbox small{display:block; margin-top:10px; color:rgba(255,255,255,.7); font-size:.8rem}
+.formbox .btn{background:var(--blue); color:#fff; width:100%; text-align:center; font-size:1.05rem; padding:15px}
+.formbox small{display:block; margin-top:10px; color:var(--muted); font-size:.8rem}
 footer{border-top:1px solid var(--line); text-align:center; color:var(--muted); font-size:.88rem; padding:28px 20px}
 
 .reveal{opacity:0; transform:translateY(14px); transition:opacity .6s, transform .6s}
@@ -471,7 +444,7 @@ footer{border-top:1px solid var(--line); text-align:center; color:var(--muted); 
     <div class="cols">
       <div>
         <h2>Request access to the dataset</h2>
-        <p style="color:rgba(255,255,255,.85); margin:0">The responses include model outputs to harmful and deceptive prompts, so the full dataset is shared on request for research use only.</p>
+        <p style="margin:0">The responses include model outputs to harmful and deceptive prompts, so the full dataset is shared on request for research use only.</p>
         <ul>
           <li>Paired generations for all six runs, with full requests and token IDs</li>
           <li>Raw judge outputs with strict and historical parser labels</li>
@@ -480,7 +453,7 @@ footer{border-top:1px solid var(--line); text-align:center; color:var(--muted); 
         </ul>
       </div>
       <div class="formbox">
-        <h3 style="color:#fff">How to get it</h3>
+        <h3>How to get it</h3>
         <ol>
           <li>Fill in the Google Form with your name, affiliation and intended use.</li>
           <li>We review each request.</li>
@@ -673,7 +646,6 @@ const so=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting) navA
 document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
 
 renderExplorer(); renderMatrix(); renderSlope();
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{renderMatrix(); renderSlope();});
 </script>
 </body>
 </html>
